@@ -38,7 +38,19 @@ unzip calprotectin_bagel_export.zip
 Related: [Scalable_FeatureFinder_Rust PR #87](https://github.com/Wang-Bioinformatics-Lab/Scalable_FeatureFinder_Rust/pull/87)
 (orphan MS2 rescue after gap filling, found during this analysis).
 
-# ReDU metadata table, 2026-10-16 (latest)
+# ReDU metadata table, test run 25 (2026-12-06, latest)
+
+**Download:** [ReDU_test_run25_2026-12-06/ReDU_test_run25_2026-12-06.zip](ReDU_test_run25_2026-12-06/ReDU_test_run25_2026-12-06.zip)
+(29.5 MB; unzips to a 1.81 GB TSV, 1,436,645 rows, one row per USI), or the same table as
+[parquet](ReDU_test_run25_2026-12-06/ReDU_test_run25_2026-12-06.parquet) (17.7 MB). Metadata of public MassIVE/GNPS,
+MetaboLights, Metabolomics Workbench and NORMAN datasets, from a complete Nextflow run of the
+[PublicDataset_ReDU_Metadata_Workflow](https://github.com/Wang-Bioinformatics-Lab/PublicDataset_ReDU_Metadata_Workflow)
+at commit `3e11315` from a fresh clone. It lacks the fixes pushed on 2026-12-10. Those and the known problems are in
+[ReDU_test_run25_2026-12-06/README.md](ReDU_test_run25_2026-12-06/README.md).
+
+Earlier test run: [ReDU_test_run22_2026-11-12/](ReDU_test_run22_2026-11-12/).
+
+# ReDU metadata table, 2026-10-16
 
 **Download:** [redu_2026-10-16/redu_merged_metadata_2026-10-16.zip](redu_2026-10-16/redu_merged_metadata_2026-10-16.zip)
 (21.7 MB; unzips to a 1.39 GB TSV, 1,295,887 rows, one row per USI). Metadata of public MassIVE/GNPS,
